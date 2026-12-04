@@ -1,12 +1,9 @@
 # Queue Using Array
 Code =
 #include <stdio.h>
-
 #define MAX 100
-
 int queue[MAX];
 int front = -1, rear = -1;
-
 void enqueue(int value)
 {
     if (rear == MAX - 1)
@@ -17,12 +14,10 @@ void enqueue(int value)
     {
         if (front == -1)
             front = 0;
-
         queue[++rear] = value;
         printf("%d inserted\n", value);
     }
 }
-
 void dequeue()
 {
     if (front == -1 || front > rear)
@@ -32,16 +27,13 @@ void dequeue()
     else
     {
         printf("Deleted Element: %d\n", queue[front++]);
-
         if (front > rear)
             front = rear = -1;
     }
 }
-
 void display()
 {
     int i;
-
     if (front == -1)
     {
         printf("Queue is Empty\n");
@@ -49,30 +41,24 @@ void display()
     else
     {
         printf("Queue Elements: ");
-
         for (i = front; i <= rear; i++)
         {
             printf("%d ", queue[i]);
         }
-
         printf("\n");
     }
 }
-
 int main()
 {
     int choice, value;
-
     while (1)
     {
         printf("\n1. Enqueue");
         printf("\n2. Dequeue");
         printf("\n3. Display");
         printf("\n4. Exit");
-
         printf("\nEnter your choice: ");
         scanf("%d", &choice);
-
         switch (choice)
         {
             case 1:
@@ -80,7 +66,7 @@ int main()
                 scanf("%d", &value);
                 enqueue(value);
                 break;
-
+            
             case 2:
                 dequeue();
                 break;
