@@ -46,6 +46,12 @@ The repository includes practical implementations of:
 * Counting Even and Odd Elements
 * Counting Positive and Negative Elements
 * Circular Queue
+* Stack Operations (Array and Linked List)
+* Infix to Postfix and Prefix Conversion
+* Postfix Expression Evaluation
+* Parentheses Matching
+* Reverse String Using Stack
+* Queue Using Array
 * Singly Linked List
 * Linked List Insertion
 * Linked List Deletion
@@ -116,6 +122,18 @@ The repository includes practical implementations of:
 |      55 | Insert Node (Circular Linked List)   | `55_CircularInsertNode.c`           |
 |      56 | Delete Node (Circular Linked List)   | `56_CircularDeleteNode.c`           |
 |      57 | Display Circular Linked List         | `57_CircularDisplay.c`              |
+|      58 | Stack Using Array                    | `58_StackUsingArray.c`              |
+|      59 | Stack Using Linked List              | `59_StackUsingLinkedList.c`         |
+|      60 | Push Operation                       | `60_PushOperation.c`                |
+|      61 | Pop Operation                        | `61_PopOperation.c`                 |
+|      62 | Peek Operation                       | `62_PeekOperation.c`                |
+|      63 | Display Stack                        | `63_DisplayStack.c`                 |
+|      64 | Infix to Postfix                     | `64_InfixToPostfix.c`               |
+|      65 | Infix to Prefix                      | `65_InfixToPrefix.c`                |
+|      66 | Postfix Evaluation                   | `66_PostfixEvaluation.c`            |
+|      67 | Parentheses Matching                 | `67_ParenthesesMatching.c`          |
+|      68 | Reverse String Using Stack           | `68_ReverseStringUsingStack.c`      |
+|      69 | Queue Using Array                    | `69_QueueUsingArray.c`              |
 ---
 
 ## 🔍 1. Linear Search
@@ -953,6 +971,18 @@ This program deletes the last node from a **Doubly Linked List** by traversing t
 | Circular List Insert Node          | O(n)                |
 | Circular List Delete Node          | O(n)                |
 | Circular List Display              | O(n)                |
+| Stack Push                          | O(1)                |
+| Stack Pop                           | O(1)                |
+| Stack Peek                          | O(1)                |
+| Stack Display                       | O(n)                |
+| Infix to Postfix Conversion         | O(n)                |
+| Infix to Prefix Conversion          | O(n)                |
+| Postfix Evaluation                  | O(n)                |
+| Parentheses Matching                | O(n)                |
+| Reverse String Using Stack          | O(n)                |
+| Queue Enqueue                       | O(1)                |
+| Queue Dequeue                       | O(1)                |
+| Queue Display                       | O(n)                |
 ---
 
 ## ▶️ How to Run
@@ -1075,6 +1105,18 @@ DSA-Practice/
 ├── 55_CircularInsertNode.c
 ├── 56_CircularDeleteNode.c
 ├── 57_CircularDisplay.c
+├── 58_StackUsingArray.c
+├── 59_StackUsingLinkedList.c
+├── 60_PushOperation.c
+├── 61_PopOperation.c
+├── 62_PeekOperation.c
+├── 63_DisplayStack.c
+├── 64_InfixToPostfix.c
+├── 65_InfixToPrefix.c
+├── 66_PostfixEvaluation.c
+├── 67_ParenthesesMatching.c
+├── 68_ReverseStringUsingStack.c
+├── 69_QueueUsingArray.c
 └── README.md
 ```
 
