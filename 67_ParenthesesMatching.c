@@ -2,37 +2,29 @@
 Code =
 #include <stdio.h>
 #include <string.h>
-
 #define MAX 100
-
 char stack[MAX];
 int top = -1;
-
 void push(char ch)
 {
     stack[++top] = ch;
 }
-
 char pop()
 {
     return stack[top--];
 }
-
 int isMatching(char open, char close)
 {
     return (open == '(' && close == ')') ||
            (open == '{' && close == '}') ||
            (open == '[' && close == ']');
 }
-
 int main()
 {
     char str[MAX];
     int i, valid = 1;
-
     printf("Enter an expression: ");
     scanf("%s", str);
-
     for (i = 0; i < strlen(str); i++)
     {
         if (str[i] == '(' || str[i] == '{' || str[i] == '[')
@@ -48,15 +40,12 @@ int main()
             }
         }
     }
-
     if (top != -1)
         valid = 0;
-
     if (valid)
         printf("Parentheses are Balanced");
     else
         printf("Parentheses are Not Balanced");
-
     return 0;
 }
 
