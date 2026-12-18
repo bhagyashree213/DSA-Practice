@@ -1,19 +1,15 @@
 # Deque in C
 Code =
-
 #include <stdio.h>
 #define MAX 5
-
 int deque[MAX];
 int front = -1, rear = -1;
-
 void insertFront(int value) {
     if ((front == 0 && rear == MAX - 1) ||
         (front == rear + 1)) {
         printf("Deque is Full!\n");
         return;
     }
-
     if (front == -1) {
         front = rear = 0;
     } else if (front == 0) {
@@ -21,11 +17,9 @@ void insertFront(int value) {
     } else {
         front--;
     }
-
     deque[front] = value;
     printf("%d inserted at front.\n", value);
 }
-
 void insertRear(int value) {
     if ((front == 0 && rear == MAX - 1) ||
         (front == rear + 1)) {
@@ -40,19 +34,15 @@ void insertRear(int value) {
     } else {
         rear++;
     }
-
     deque[rear] = value;
     printf("%d inserted at rear.\n", value);
 }
-
 void deleteFront() {
     if (front == -1) {
         printf("Deque is Empty!\n");
         return;
     }
-
     printf("Deleted element: %d\n", deque[front]);
-
     if (front == rear) {
         front = rear = -1;
     } else if (front == MAX - 1) {
@@ -61,15 +51,12 @@ void deleteFront() {
         front++;
     }
 }
-
 void deleteRear() {
     if (front == -1) {
         printf("Deque is Empty!\n");
         return;
     }
-
     printf("Deleted element: %d\n", deque[rear]);
-
     if (front == rear) {
         front = rear = -1;
     } else if (rear == 0) {
@@ -78,31 +65,23 @@ void deleteRear() {
         rear--;
     }
 }
-
 void display() {
     if (front == -1) {
         printf("Deque is Empty!\n");
         return;
     }
-
     printf("Deque: ");
     int i = front;
-
     while (1) {
         printf("%d ", deque[i]);
-
         if (i == rear)
             break;
-
         i = (i + 1) % MAX;
     }
-
     printf("\n");
 }
-
 int main() {
     int choice, value;
-
     while (1) {
         printf("\n--- Deque Operations ---\n");
         printf("1. Insert Front\n");
@@ -113,7 +92,6 @@ int main() {
         printf("6. Exit\n");
         printf("Enter choice: ");
         scanf("%d", &choice);
-
         switch (choice) {
             case 1:
                 printf("Enter value: ");
