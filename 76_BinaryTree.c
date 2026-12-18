@@ -2,41 +2,32 @@
 Code =
 #include <stdio.h>
 #include <stdlib.h>
-
 struct Node {
     int data;
     struct Node *left;
     struct Node *right;
 };
-
 struct Node* createNode(int value) {
     struct Node* newNode =
         (struct Node*)malloc(sizeof(struct Node));
-
     if (newNode == NULL) {
         printf("Memory allocation failed!\n");
         exit(1);
     }
-
     newNode->data = value;
     newNode->left = NULL;
     newNode->right = NULL;
-
     return newNode;
 }
-
 struct Node* insert(struct Node* root, int value) {
     if (root == NULL)
         return createNode(value);
-
     if (value < root->data)
         root->left = insert(root->left, value);
     else if (value > root->data)
         root->right = insert(root->right, value);
-
     return root;
 }
-
 void inorder(struct Node* root) {
     if (root != NULL) {
         inorder(root->left);
@@ -52,7 +43,6 @@ void preorder(struct Node* root) {
         preorder(root->right);
     }
 }
-
 void postorder(struct Node* root) {
     if (root != NULL) {
         postorder(root->left);
@@ -60,24 +50,18 @@ void postorder(struct Node* root) {
         printf("%d ", root->data);
     }
 }
-
 int search(struct Node* root, int value) {
     if (root == NULL)
         return 0;
-
     if (root->data == value)
         return 1;
-
     if (value < root->data)
         return search(root->left, value);
-
     return search(root->right, value);
 }
-
 int main() {
     struct Node* root = NULL;
     int choice, value;
-
     while (1) {
         printf("\n--- Binary Tree Operations ---\n");
         printf("1. Insert Node\n");
@@ -88,7 +72,6 @@ int main() {
         printf("6. Exit\n");
         printf("Enter choice: ");
         scanf("%d", &choice);
-
         switch (choice) {
             case 1:
                 printf("Enter value: ");
